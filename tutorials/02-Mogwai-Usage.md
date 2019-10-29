@@ -18,7 +18,7 @@ Mogwai loads the scene specified by the script, or `Arcade` if no scene is speci
 ## Mogwai UI
 Once you have a script (and optionally, a scene) loaded, you should see something similar to 
 
-![MogwaiUI](/tutorials/images/MogwaiUI.png)
+[[/tutorials/images/MogwaiUI.png]]
 
 Major UI elements:
 

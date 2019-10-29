@@ -3,7 +3,7 @@ Now that we've written a simple render pass, we turn our attention to creating a
 ## Render Graph Editor
 Set `RenderGraphEditor` as the startup project and launch it as you did Mogwai. You'll see a screen similar to this:
 
-![RenderGraphEditor](/tutorials/images/RenderGraphEditor.png)
+[[/tutorials/images/RenderGraphEditor.png]]
 
 Major UI Elements:
 
@@ -23,20 +23,20 @@ The general process for creating graphs using the editor is as follows:
 
 As an example, we'll create a graph using the render pass `ExampleBlitPass` we wrote in the previous tutorial. To start, drag an `ImageLoader` and `ExampleBlitPass` into the graph editor pane and set an image for `ImageLoader` by clicking on it then selecting `Load Image` in the Render UI window. Then, connect the `ImageLoader` output labeled `dst` with the `ExampleBlitPass` input labeled `input` with an edge by clicking on the circle and dragging (be sure to click the outer half as clicking on the inner half current moves the pass' block around instead). Finally, hover over the `output` circle for `ExampleBlitPass` and check the `Graph Output` box, marking it as this graph's output. Your graph should look like this:
 
-![ExampleBlitPassGraph](/tutorials/images/ExampleBlitPassGraph.png)
+[[/tutorials/images/ExampleBlitPassGraph.png]]
 
 Clicking `Open in Mogwai` will then launch Mogwai and automatically load the currently active graph. If you did everything correctly, you should simply see the image you loaded in `ImageLoader` displayed on-screen.
 
 ### Editing Graphs Live
 You can also directly edit a graph and have those changes reflected in real-time using the Render Graph Editor. To do this, start by launching the graph's script in Mogwai. Click the `Edit` button below the dropdown for selecting the active graph, which will launch the Render Graph Editor with the currently active graph loaded by default. Here is the graph we created above again with its render in Mogwai:
 
-![ExampleBlitPassWithRenderer](/tutorials/images/ExampleBlitPassWithRenderer.png)
+[[/tutorials/images/ExampleBlitPassWithRenderer.png]]
 
 From here, you can modify a render pass' properties by clicking on the pass; its options will appear in the Render UI window to the right. In most cases, any change will be immediately reflected in Mogwai as long as the graph and selected output remain valid. If you are removing passes, make sure to first select an output in the Graph UI in Mogwai that will remain valid afterwards before making any changes. On the other hand, if you are adding passes and will be changing the graph's output, be aware that you will need to manually select the new output in Mogwai.
 
 As an example, we'll modify our graph by removing `ExampleBlitPass` and adding a `ToneMapper` instead. Since we are removing `ExampleBlitPass`, select `List all outputs` and set the current output in Mogwai to `ImageLoader.dst` before removing `ExampleBlitPass` from the graph. Then, drag a `ToneMapper` pass from the Render Passes window to the graph editor pane. Connect the `dst` field of `ImageLoader` to the `src` field of `ToneMapper` and set the `dst` field of `ToneMapper` as the graph output. Either select `ToneMapper.dst` from the outputs dropdown or uncheck `List all outputs` and you should see something like this:
 
-![GraphEdits](/tutorials/images/GraphEdits.png)
+[[/tutorials/images/GraphEdits.png]]
 
 Changing any pass-specific properties will reflect those changes in the renderer in real time.
 
