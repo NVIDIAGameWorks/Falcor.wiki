@@ -5,6 +5,9 @@ Welcome to the Falcor wiki! More pages will be added over time.
 * [[Mogwai Usage | 02-Mogwai-Usage]]
 * [[Implementing a Render Pass | 03-Implementing-A-Render-Pass]]
 * [[Creating and Editing Render Graphs | 04-Creating-and-Editing-Render-Graphs]]
+* Basic Rendering
+* Shading
+* Raytracing
 
 ## Usage
 * [[Index | index]]
